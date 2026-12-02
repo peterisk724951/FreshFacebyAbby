@@ -10,6 +10,7 @@ const tabs = [
   { href: "/admin/appointments", label: "Appointments", icon: "calendar" },
   { href: "/admin/revenue", label: "Revenue", icon: "dollar" },
   { href: "/admin/customers", label: "Customers", icon: "users" },
+  { href: "/admin/intakes", label: "Intakes", icon: "clipboard" },
   { href: "/admin/contacts", label: "Messages", icon: "mail" },
   { href: "/admin/subscribers", label: "Subscribers", icon: "bell" },
 ];
@@ -63,6 +64,12 @@ function TabIcon({ icon }: { icon: string }) {
           <path d="M3 5h18v14H3zM3 5l9 7 9-7" />
         </svg>
       );
+    case "clipboard":
+      return (
+        <svg {...props}>
+          <path d="M9 4h6v3H9zM9 4a2 2 0 00-2 2H6a2 2 0 00-2 2v12a2 2 0 002 2h12a2 2 0 002-2V8a2 2 0 00-2-2h-1a2 2 0 00-2-2M8 12h8M8 16h5" />
+        </svg>
+      );
     case "bell":
       return (
         <svg {...props}>
@@ -95,7 +102,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-surface flex">
       {/* Sidebar */}
-      <aside className="hidden md:flex w-64 bg-inverse-surface text-surface flex-col fixed h-screen">
+      <aside className="hidden md:flex w-64 bg-inverse-surface text-surface flex-col fixed h-screen print:hidden">
         <div className="p-6 pb-8">
           <Link
             href="/admin"
@@ -146,7 +153,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
       </aside>
 
       {/* Mobile header */}
-      <div className="md:hidden fixed top-0 left-0 right-0 z-50 bg-inverse-surface text-surface">
+      <div className="md:hidden fixed top-0 left-0 right-0 z-50 bg-inverse-surface text-surface print:hidden">
         <div className="flex items-center justify-between px-4 py-3">
           <Link
             href="/admin"
@@ -191,7 +198,7 @@ export function AdminShell({ children }: { children: React.ReactNode }) {
       </div>
 
       {/* Main content */}
-      <main className="flex-1 md:ml-64 pt-24 md:pt-0">
+      <main className="flex-1 md:ml-64 pt-24 md:pt-0 print:ml-0 print:pt-0">
         <div className="p-6 md:p-10 max-w-6xl">{children}</div>
       </main>
     </div>
