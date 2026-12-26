@@ -23,7 +23,7 @@ export default function CancellationPolicyPage() {
                   24-Hour Notice
                 </h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
-                  Cancellations must be made at least 24 hours before your
+                  Please cancel or reschedule at least 24 hours before your
                   appointment to avoid a fee. This allows us to offer the
                   time slot to another client.
                 </p>
@@ -34,8 +34,8 @@ export default function CancellationPolicyPage() {
                   Late Cancellations
                 </h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
-                  Appointments cancelled within 24 hours of the scheduled time
-                  will incur a charge of 50% of the service cost.
+                  Appointments cancelled or rescheduled within 24 hours of the
+                  scheduled time will incur a charge of 50% of the service cost.
                 </p>
               </div>
 
@@ -51,8 +51,11 @@ export default function CancellationPolicyPage() {
               <div>
                 <h2 className="font-headline text-2xl mb-4">Late Arrivals</h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
-                  Arriving more than 15 minutes late may result in rescheduling,
-                  subject to the same cancellation policies above.
+                  If you arrive late, your service may be shortened so the next
+                  client starts on time, and you will be charged for the service
+                  you booked. If you are more than 15 minutes late and there is
+                  not enough time to perform the service, the full price is
+                  charged.
                 </p>
               </div>
 
