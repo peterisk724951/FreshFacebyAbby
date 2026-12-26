@@ -29,7 +29,7 @@ const services = [
     duration: "75 min",
     price: "$125",
     description:
-      "Your go-to luxury facial. This deeply restorative treatment is fully customized to your skin needs and includes a double cleanse, exfoliation, facial massage, treatment mask, extractions (if needed), and hydration. A diamond-tip microdermabrasion gently resurfaces the skin for a refined texture, while LED light therapy targets inflammation or aging (as needed).",
+      "Your go-to luxury facial. This deeply restorative treatment is fully customized to your skin needs and includes a double cleanse, exfoliation, facial massage, treatment mask, extractions (if needed), and hydration. A diamond-tip microdermabrasion gently resurfaces the skin for a refined texture, with LED light therapy as needed.",
     includes: [
       "Double cleanse",
       "Exfoliation",
