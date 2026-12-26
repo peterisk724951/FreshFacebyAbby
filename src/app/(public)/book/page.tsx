@@ -47,7 +47,7 @@ const services = [
     duration: "90 min",
     price: "$150",
     description:
-      "An elevated and intensive treatment for transformative results. Includes all the essentials: deep double cleanse, microdermabrasion, facial massage, LED light therapy, and a professional-grade chemical peel (if suitable for your skin). Helps smooth texture, lighten hyperpigmentation, and target signs of aging with no harsh downtime.",
+      "An extended facial experience combining personalized skincare, nourishment and restorative self-care. Includes all the essentials: deep double cleanse, microdermabrasion, facial massage, LED light therapy, and a professional-grade chemical peel (if suitable for your skin).",
     includes: [
       "Deep double cleanse",
       "Microdermabrasion",
@@ -63,7 +63,7 @@ const services = [
     duration: "60 min",
     price: "$110",
     description:
-      "A targeted facial designed to calm inflammation, clear congestion, and rebalance oily or breakout-prone skin. This treatment includes a double cleanse with pore-purifying ingredients, enzyme exfoliation or a gentle chemical exfoliant, steam, thorough extractions (if needed), a soothing treatment mask, and high frequency to kill acne-causing bacteria.",
+      "A customized facial focused on congested and blemish-prone skin. This treatment includes a double cleanse with pore-purifying ingredients, enzyme exfoliation or a gentle chemical exfoliant, steam, thorough extractions (if needed), a soothing treatment mask, and high frequency.",
     includes: [
       "Pore-purifying double cleanse",
       "Enzyme or chemical exfoliation",

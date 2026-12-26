@@ -117,8 +117,8 @@ export default function Home() {
                   Ultimate Renewal Facial
                 </h3>
                 <p className="font-body text-sm text-on-surface-variant mt-3 md:mt-4 leading-relaxed font-light">
-                  Intensive treatment for transformative results and
-                  age-defying radiance.
+                  An extended facial experience combining personalized skincare,
+                  nourishment and restorative self-care.
                 </p>
               </div>
               <svg className="w-8 h-8 mt-6 text-outline-variant group-hover:text-primary transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1">
@@ -135,8 +135,8 @@ export default function Home() {
                   Clarifying Acne Facial
                 </h3>
                 <p className="font-body text-sm text-on-surface-variant mt-3 md:mt-4 leading-relaxed font-light">
-                  Focused cosmetic skincare for blemish-prone and congested
-                  skin, with personalized homecare guidance.
+                  Focused skincare for blemish-prone and congested skin,
+                  with personalized homecare guidance.
                 </p>
               </div>
               <svg className="w-8 h-8 mt-6 text-outline-variant group-hover:text-primary transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1">
