@@ -66,7 +66,7 @@ export default function BeforeYourAppointmentPage() {
                   Late Arrivals
                 </h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
-                  Arriving more than 15 minutes late may result in a shortened
+                  Arriving more than 10 minutes late may result in a shortened
                   session or rescheduling.
                 </p>
               </div>
