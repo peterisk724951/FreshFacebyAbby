@@ -61,7 +61,7 @@ const services = [
     name: "Clarifying Acne Facial",
     slug: "clarifying-acne-facial",
     duration: "60 min",
-    price: "From $110",
+    price: "$110",
     description:
       "A targeted facial designed to calm inflammation, clear congestion, and rebalance oily or breakout-prone skin. This treatment includes a double cleanse with pore-purifying ingredients, enzyme exfoliation or a gentle chemical exfoliant, steam, thorough extractions (if needed), a soothing treatment mask, and high frequency to kill acne-causing bacteria.",
     includes: [

@@ -45,8 +45,8 @@ export default function AftercarePage() {
                 <h2 className="font-headline text-2xl mb-4">The Next Week</h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
                   Wait 3&ndash;5 days before using retinol, exfoliating acids or
-                  scrubs, or 5&ndash;7 days if you had microdermabrasion or
-                  dermaplaning. Avoid facial waxing, threading or other hair
+                  scrubs, or 5&ndash;7 days if you had microdermabrasion.
+                  Avoid facial waxing, threading or other hair
                   removal for 7 days. Hold off on at-home peels and skincare
                   devices, and avoid tanning and direct sun.
                 </p>
@@ -69,8 +69,8 @@ export default function AftercarePage() {
                 <h2 className="font-headline text-2xl mb-4">What&apos;s Normal</h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
                   Mild redness or tightness for a few hours is completely
-                  normal. Light flaking 2&ndash;5 days after microdermabrasion or
-                  dermaplaning is part of the renewal process, so let it shed
+                  normal. Light flaking 2&ndash;5 days after microdermabrasion
+                  is part of the renewal process, so let it shed
                   naturally and keep moisturizing. A few small breakouts can
                   appear as congestion clears.
                 </p>

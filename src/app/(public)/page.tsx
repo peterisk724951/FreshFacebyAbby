@@ -129,14 +129,14 @@ export default function Home() {
             <a href="/book?service=clarifying-acne-facial" className="bg-surface p-8 md:p-10 flex flex-col justify-between md:aspect-[3/4] hover:bg-surface-container-low transition-colors duration-500 group">
               <div>
                 <span className="font-label text-[10px] text-primary tracking-widest uppercase">
-                  From $110
+                  60 min / $110
                 </span>
                 <h3 className="font-headline text-2xl md:text-3xl mt-4 md:mt-6 group-hover:italic transition-all">
                   Clarifying Acne Facial
                 </h3>
                 <p className="font-body text-sm text-on-surface-variant mt-3 md:mt-4 leading-relaxed font-light">
-                  Calm inflammation and clear congestion with targeted
-                  medical-grade products.
+                  Focused cosmetic skincare for blemish-prone and congested
+                  skin, with personalized homecare guidance.
                 </p>
               </div>
               <svg className="w-8 h-8 mt-6 text-outline-variant group-hover:text-primary transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1">
