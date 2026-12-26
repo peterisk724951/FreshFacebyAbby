@@ -51,7 +51,7 @@ export default function CancellationPolicyPage() {
               <div>
                 <h2 className="font-headline text-2xl mb-4">Late Arrivals</h2>
                 <p className="font-body text-lg leading-relaxed font-light text-on-surface-variant max-w-2xl">
-                  Arriving more than 10 minutes late may result in rescheduling,
+                  Arriving more than 15 minutes late may result in rescheduling,
                   subject to the same cancellation policies above.
                 </p>
               </div>
